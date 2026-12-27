@@ -1,0 +1,38 @@
+.features{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.features h2{
+    color:#0f172a;
+    font-size:35px;
+    margin-bottom:40px;
+}
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+
+    width:250px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card h3{
+
+    color:#2563eb;
+}
+
+.card p{
+
+    color:#666;
+    line-height:1.8;
+}
